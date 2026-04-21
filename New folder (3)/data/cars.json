@@ -1,0 +1,74 @@
+[
+  {
+    "id": "zenith-voyager",
+    "name": "Zenith Voyager",
+    "type": "Full-Size SUV",
+    "price": 3850000,
+    "seats": 7,
+    "range": 580,
+    "topSpeed": 200,
+    "acceleration": 6.8,
+    "image": "./assets/images/voyager.png",
+    "features": ["All-Wheel Drive", "Air Suspension", "Captain Seats", "Level 2 ADAS", "Heads-Up Display"]
+  },
+  {
+    "id": "zenith-safari",
+    "name": "Zenith Safari",
+    "type": "Premium SUV",
+    "price": 2450000,
+    "seats": 7,
+    "range": 520,
+    "topSpeed": 180,
+    "acceleration": 7.5,
+    "image": "./assets/images/model_x.png",
+    "features": ["Panoramic Sunroof", "Ventilated Front Seats", "360-Degree Camera", "JBL Premium Audio", "6 Airbags Standard"]
+  },
+  {
+    "id": "zenith-aura",
+    "name": "Zenith Aura",
+    "type": "Premium Sedan",
+    "price": 1920000,
+    "seats": 5,
+    "range": 500,
+    "topSpeed": 200,
+    "acceleration": 6.9,
+    "image": "./assets/images/model_s.png",
+    "features": ["Electric Driver Seat", "Cooled Glovebox", "Premium Sony Sound", "Smart Key Access", "Rear AC Vents"]
+  },
+  {
+    "id": "zenith-cruiser",
+    "name": "Zenith Cruiser",
+    "type": "Mid-Size SUV",
+    "price": 1850000,
+    "seats": 5,
+    "range": 450,
+    "topSpeed": 175,
+    "acceleration": 8.5,
+    "image": "./assets/images/model_y.png",
+    "features": ["Air Purifier", "Connected Car Tech", "10.25-inch Touchscreen", "Tire Pressure Monitor", "Drive Modes"]
+  },
+  {
+    "id": "zenith-city",
+    "name": "Zenith City",
+    "type": "Executive Sedan",
+    "price": 1580000,
+    "seats": 5,
+    "range": 480,
+    "topSpeed": 190,
+    "acceleration": 8.2,
+    "image": "./assets/images/model_3.png",
+    "features": ["Lane Keep Assist", "Wireless Apple CarPlay", "Leather Upholstery", "Ambient Lighting", "Digital Cluster"]
+  },
+  {
+    "id": "zenith-nexus",
+    "name": "Zenith Nexus",
+    "type": "Compact SUV",
+    "price": 1250000,
+    "seats": 5,
+    "range": 350,
+    "topSpeed": 160,
+    "acceleration": 9.5,
+    "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&q=80&w=1000",
+    "features": ["Projector Headlamps", "Keyless Entry", "Rear Parking Camera", "Dual Airbags", "Cruise Control"]
+  }
+]
